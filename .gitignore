@@ -1,0 +1,9 @@
+venv/
+dataset/
+captures/
+violations/
+Hairnet-Mask-Detection/
+worker_test.jpg
+*.onnx
+__pycache__/
+*.pyc
